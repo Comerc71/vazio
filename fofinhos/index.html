@@ -46,6 +46,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 <div class="band">
 <h1>Fofinhos e <b>Perigosos</b></h1>
 <p class="sub">Um curta animado sobre quatro bichos de cara meiga (e mais um bônus em casa) que podem te mandar para o hospital.</p>
+<audio id="au" src="narracao.mp3" preload="auto"></audio>
 <div class="stage" id="stage">
   <svg id="sv" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-label="Animação"></svg>
   <div class="tag" id="tag" style="opacity:0"></div>
@@ -55,11 +56,12 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 <div class="ctl">
   <button id="pp">Pausar</button>
   <button id="rs">Recomeçar</button>
+  <button id="mu" aria-pressed="false">Som: ligado</button>
   <div class="bar" id="bar" role="slider" aria-label="Linha do tempo" tabindex="0"><i></i><u id="fill"></u></div>
   <span class="time" id="tm">0:00</span>
 </div>
 <div class="chips" id="chips"></div>
-<p class="note">Personagens e cenários originais, desenhados em SVG e animados direto no navegador. Os números das legendas são aproximados. Use ← e → para pular 5 segundos e a barra de espaço para pausar.</p>
+<p class="note">Personagens e cenários originais, desenhados em SVG e animados direto no navegador. Os números das legendas são aproximados. Narração em voz sintética (Piper, voz pt-BR “faber”). Use ← e → para pular 5 segundos e a barra de espaço para pausar.</p>
 </div>
 <script>
 {
@@ -314,6 +316,8 @@ const S=[
   <text x="640" y="620" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="30" fill="#f3e9ff" opacity="${P(t,1,2)}">Olhe, admire… e mantenha distância.</text>`;
  },cap:[]}
 ];
+const NARR=[{"d": 7.19, "cap": [[0.5, "Fofinhos e perigosos! Bichos que parecem inofensivos… mas que podem te mandar direto pro hospital."]]}, {"d": 14.9, "cap": [[0.3, "O casuar parece um passarão desajeitado, quase uma galinha gigante e fofinha…"], [6.42, "Mas o dedo interno de cada pé tem uma garra de uns 12 cm."], [10.39, "Um chute dele pode rasgar um predador. Ou um curioso."]]}, {"d": 15.03, "cap": [[0.3, "O urso-pardo parece um bicho de pelúcia gigante, daqueles que dá vontade de abraçar…"], [6.6, "Mas ele pode passar dos 300 kg…"], [9.17, "…e corre a até 55 km/h. Fugir correndo não adianta muito."]]}, {"d": 15.23, "cap": [[0.3, "O baiacu é uma bolinha simpática, que vira balão quando se assusta."], [5.78, "Mas o fígado, a pele e outros órgãos guardam tetrodotoxina."], [9.77, "Um veneno até mil vezes mais potente que o cianeto. E não existe antídoto."]]}, {"d": 15.35, "cap": [[0.3, "O tamanduá-bandeira só quer saber de formigas e cupins…"], [5.53, "Mas, encurralado, ele fica de pé e abre os braços."], [9.13, "As garras da frente passam de 10 cm. E já houve mortes de pessoas aqui no Brasil."]]}, {"d": 13.39, "cap": [[0.3, "E o gatinho que dorme na sua cama? Inofensivo, né?"], [5.03, "Um arranhão ou uma mordida pode transmitir a bactéria Bartonella…"], [8.68, "…a famosa “doença da arranhadura do gato”. E ele sabe disso."]]}, {"d": 5, "cap": [[0.7, "Olhe, admire… e mantenha distância."]]}];
+S.forEach((s,i)=>{s.d=NARR[i].d;s.cap=NARR[i].cap});
 const starts=[];let tot=0;S.forEach(s=>{starts.push(tot);tot+=s.d});
 
 /* ---------- player ---------- */
@@ -334,9 +338,12 @@ function render(){
   const sh=sc.tag&&lt<sc.d-.4;tag.style.opacity=sh?1:0;tag.style.transform=`rotate(-3deg) scale(${sh?1:.8})`;
   fill.style.width=(T/tot*100)+'%';tm.textContent=`${fmt(T)} / ${fmt(tot)}`;bar.setAttribute('aria-valuenow',Math.round(T));
 }
-function loop(now){if(playing){T+=Math.min(.05,(now-last)/1000);if(T>=tot){T=tot-.001;setPlay(false);big.hidden=false;big.firstChild.textContent='↻ Assistir de novo'}}last=now;render();requestAnimationFrame(loop)}
-function setPlay(v){playing=v;pp.textContent=v?'Pausar':'Continuar';if(v)big.hidden=true}
-const seek=t=>{T=Math.max(0,Math.min(tot-.001,t));render()};
+const au=document.getElementById('au'),mu=document.getElementById('mu');let auOk=true;au.onerror=()=>{auOk=false};
+const auPlay=()=>{if(!auOk)return;try{au.currentTime=T;const pr=au.play();pr&&pr.catch(()=>{})}catch(e){}};
+mu.onclick=()=>{au.muted=!au.muted;mu.textContent=au.muted?'Som: desligado':'Som: ligado';mu.setAttribute('aria-pressed',au.muted)};
+function loop(now){if(playing){T+=Math.min(.05,(now-last)/1000);if(auOk&&!au.paused&&!au.seeking&&au.readyState>2&&au.currentTime>0){const d=au.currentTime-T;if(Math.abs(d)<.5)T+=d*.2;else au.currentTime=T}if(T>=tot){T=tot-.001;setPlay(false);big.hidden=false;big.firstChild.textContent='↻ Assistir de novo'}}last=now;render();requestAnimationFrame(loop)}
+function setPlay(v){playing=v;pp.textContent=v?'Pausar':'Continuar';if(v){big.hidden=true;auPlay()}else au.pause()}
+const seek=t=>{T=Math.max(0,Math.min(tot-.001,t));render();if(auOk){try{au.currentTime=T}catch(e){}}};
 window.seekTo=seek;
 big.onclick=()=>{if(T>=tot-.01)T=0;setPlay(true)};
 pp.onclick=()=>setPlay(!playing);
