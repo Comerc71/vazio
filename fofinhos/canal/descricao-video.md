@@ -47,7 +47,7 @@ Tem bicho que cabe na palma da mão e carrega veneno para matar mais de 20 adult
 
 O público não vê o campo de tags, então os nomes dos bichos podem ficar aqui sem estragar a surpresa. Eles ajudam o vídeo a aparecer quando alguém pesquisa um desses animais.
 
-animais perigosos, animais fofos que podem matar, animais mais perigosos do mundo, animais fofos e perigosos, animais venenosos, curiosidades sobre animais, você sabia, fatos curiosos, bichos perigosos, animação, desenho animado, hipopótamo, ornitorrinco, polvo de anéis azuis, lóris lento, sapo dourado, caramujo cone, canguru, casuar, tamanduá bandeira, baiacu, urso pardo, gato, vaca, reino animal, natureza
+animais perigosos, animais fofos que podem matar, histórias animadas, animação, história animada, desenho animado, animais mais perigosos do mundo, animais fofos e perigosos, animais venenosos, curiosidades sobre animais, você sabia, fatos curiosos, hipopótamo, ornitorrinco, polvo de anéis azuis, lóris lento, sapo dourado, caramujo cone, canguru, casuar, tamanduá bandeira, baiacu, urso pardo, gato, vaca
 
 ## Versão para o Short
 
