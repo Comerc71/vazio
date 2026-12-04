@@ -45,7 +45,7 @@ Você sabia que o ornitorrinco tem um esporão venenoso? Que um único polvo-de-
 
 ## Tags do YouTube (campo "Tags")
 
-animais perigosos, animais fofos que podem matar, animais mais perigosos do mundo, animais fofos e perigosos, animais venenosos, curiosidades sobre animais, você sabia, fatos curiosos, animais venenosos, bichos perigosos, animação, desenho animado, hipopótamo, ornitorrinco, polvo de anéis azuis, lóris lento, sapo dourado, caramujo cone, canguru, casuar, tamanduá bandeira, baiacu, urso pardo, gato, vaca, reino animal, natureza
+animais perigosos, animais fofos que podem matar, animais mais perigosos do mundo, animais fofos e perigosos, animais venenosos, curiosidades sobre animais, você sabia, fatos curiosos, bichos perigosos, animação, desenho animado, hipopótamo, ornitorrinco, polvo de anéis azuis, lóris lento, sapo dourado, caramujo cone, canguru, casuar, tamanduá bandeira, baiacu, urso pardo, gato, vaca, reino animal, natureza
 
 ## Versão para o Short
 
