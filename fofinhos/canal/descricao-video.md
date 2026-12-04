@@ -2,7 +2,7 @@
 
 ## Título (escolha um)
 
-1. 13 BICHOS FOFOS QUE PODEM TE MATAR 😱 (o último está na sua casa)
+1. 13 ANIMAIS FOFOS QUE PODEM TE MATAR 😱 (o último está na sua casa)
 2. Parecem inofensivos… mas podem te MATAR! | Fofinhos e Perigosos
 3. FOFO ou MORTAL? 13 animais que enganam todo mundo
 
@@ -41,11 +41,11 @@ Você sabia que o ornitorrinco tem um esporão venenoso? Que um único polvo-de-
 
 ⚠️ Este vídeo é educativo e de humor. Nunca se aproxime, toque ou alimente animais silvestres. Respeite a natureza e denuncie o tráfico de animais.
 
-#FofinhosEPerigosos #AnimaisPerigosos #Curiosidades #Animais #VocêSabia #Natureza #AnimaisFofos #Animação #FatosCuriosos #Hipopótamo #Ornitorrinco #Canguru #Baiacu #Gato #ReinoAnimal
+#AnimaisPerigosos #Curiosidades #VoceSabia #Animais #FofinhosEPerigosos
 
 ## Tags do YouTube (campo "Tags")
 
-animais perigosos, animais fofos, animais fofos e perigosos, curiosidades sobre animais, você sabia, fatos curiosos, animais venenosos, bichos perigosos, animação, desenho animado, hipopótamo, ornitorrinco, polvo de anéis azuis, lóris lento, sapo dourado, caramujo cone, canguru, casuar, tamanduá bandeira, baiacu, urso pardo, gato, vaca, reino animal, natureza
+animais perigosos, animais fofos que podem matar, animais mais perigosos do mundo, animais fofos e perigosos, animais venenosos, curiosidades sobre animais, você sabia, fatos curiosos, animais venenosos, bichos perigosos, animação, desenho animado, hipopótamo, ornitorrinco, polvo de anéis azuis, lóris lento, sapo dourado, caramujo cone, canguru, casuar, tamanduá bandeira, baiacu, urso pardo, gato, vaca, reino animal, natureza
 
 ## Versão para o Short
 
@@ -55,4 +55,11 @@ Descrição:
 5 bichos com cara de pelúcia que escondem perigos reais. O último está na sua casa! 🐱
 Vídeo completo com 13 bichos no canal 👆
 
-#shorts #AnimaisPerigosos #Curiosidades #VocêSabia #Animais #FofinhosEPerigosos
+#AnimaisPerigosos #Curiosidades #VoceSabia #shorts
+
+## Por que estas hashtags (resumo da análise)
+
+- As 3 primeiras (#AnimaisPerigosos #Curiosidades #VoceSabia) são as que o YouTube costuma destacar acima do título, então ficam as de maior busca e relevância.
+- #Animais é ampla e #FofinhosEPerigosos é a hashtag da série, de volume zero, mas cria uma página que reúne todos os episódios.
+- No total são 5 hashtags. Mais do que isso dilui o sinal e não ajuda a viralizar.
+- Sem acento (#VoceSabia), porque a maioria das pessoas digita assim.
