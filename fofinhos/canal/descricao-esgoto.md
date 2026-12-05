@@ -46,9 +46,9 @@ Tem coisa que pesa mais que um avião. Tem coisa que fez um bairro inteiro sair 
 
 ## Tags do YouTube (campo "Tags")
 
-O público não vê o campo de tags, então os itens podem aparecer aqui sem estragar a surpresa.
+Tags do nicho do canal (animação + curiosidades), sem citar o conteúdo do vídeo.
 
-coisas bizarras encontradas no esgoto, encontrado no esgoto, esgoto, histórias animadas, animação, história animada, desenho animado, curiosidades, você sabia, fatos curiosos, coisas bizarras, coisas estranhas, fatberg, monstro de gordura, jacaré no esgoto, cobra no vaso sanitário, esgoto de paris, cloaca máxima, fóssil de dinossauro, bomba da segunda guerra, lenço umedecido
+coisas bizarras, histórias animadas, animação, história animada, desenho animado, curiosidades, você sabia, fatos curiosos, curiosidades animadas, vídeos de curiosidades, coisas estranhas, mistérios, fatos incríveis, top 10, curiosidades do mundo
 
 ## Comentário fixado (sugestão)
 
