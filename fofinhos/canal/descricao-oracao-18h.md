@@ -1,6 +1,6 @@
 # Oração das 18h: abençoe a sua semana
 
-Capa: `capa-oracao-18h.png` (1280×720)
+Capa: `capa-oracao-18h.png` (1280×720) · Duração: 11:55 (permite anúncios no meio do vídeo)
 
 ## Título (escolha um)
 
