@@ -1,22 +1,22 @@
-# Renda extra em 2026: 10 formas reais (e os golpes para evitar)
+# Renda extra em 2027: 10 formas reais (e os golpes para evitar)
 
-Capa: `capa-renda-extra.png` (1280×720) · Duração: 8:09 (permite anúncios no meio do vídeo)
+Capa: `capa-renda-extra.png` (1280×720) · Duração: 8:0X (permite anúncios no meio do vídeo)
 
 ## Título (escolha um)
 
-1. RENDA EXTRA em 2026: 10 formas REAIS (sem cair em golpe)
-2. 10 jeitos de ganhar dinheiro extra em 2026 (números atualizados)
-3. Como fazer RENDA EXTRA em 2026 sem largar o emprego
+1. RENDA EXTRA em 2027: 10 formas REAIS (sem cair em golpe)
+2. 10 jeitos de ganhar dinheiro extra em 2027 (números atualizados)
+3. Como fazer RENDA EXTRA em 2027 sem largar o emprego
 
 ## Tema
 
-Formas práticas e reais de complementar a renda no Brasil, com números atualizados de dezembro de 2026 (salário mínimo, MEI, Imposto de Renda e Selic) e um alerta sobre os golpes mais comuns. Apresentado pelo Téo, em animação no estilo dos desenhos antigos.
+Formas práticas e reais de complementar a renda no Brasil em 2027, com os números mais recentes de dezembro de 2026 (salário mínimo, MEI, Imposto de Renda e Selic) e um alerta sobre os golpes mais comuns. Apresentado pelo Téo, em animação no estilo dos desenhos antigos.
 
 ## Descrição
 
 Dá pra ganhar um dinheiro extra sem cair em golpe e sem largar o emprego? Dá, sim! 💰
 
-Neste vídeo, o Téo mostra 10 formas reais de fazer renda extra em 2026, com os números atualizados: salário mínimo, limite do MEI, valor do DAS, isenção do Imposto de Renda e o que a Selic alta significa pro seu bolso.
+Neste vídeo, o Téo mostra 10 formas reais de fazer renda extra em 2027, com os números mais recentes: salário mínimo, limite do MEI, valor do DAS, isenção do Imposto de Renda e o que a Selic alta significa pro seu bolso.
 
 E no final tem o bônus mais importante: os golpes de renda extra que mais pegam gente hoje, e a regra de ouro pra nunca cair em um deles. ⚠️
 
@@ -24,7 +24,7 @@ E no final tem o bônus mais importante: os golpes de renda extra que mais pegam
 
 ⏱️ Capítulos
 0:00 Abertura
-0:26 O bolso do brasileiro em 2026
+0:26 O bolso do brasileiro hoje
 1:02 Nº 1 Desapego
 1:28 Nº 2 Serviços com IA
 2:08 Nº 3 Comida caseira
@@ -40,8 +40,8 @@ E no final tem o bônus mais importante: os golpes de renda extra que mais pegam
 7:04 Bônus: golpes de renda extra
 7:53 Encerramento
 
-📌 Números citados (dezembro de 2026)
-• Salário mínimo: R$ 1.621
+📌 Números citados (os mais recentes, de dezembro de 2026)
+• Salário mínimo: R$ 1.621 (valor de 2026; o de 2027 é reajustado em janeiro)
 • MEI: faturamento de até R$ 81 mil por ano; DAS de R$ 82,05 a R$ 87,05
 • Imposto de Renda: isenção para quem ganha até R$ 5 mil por mês (Lei 15.270/2025)
 • Selic: 13,75% ao ano
@@ -57,7 +57,7 @@ E no final tem o bônus mais importante: os golpes de renda extra que mais pegam
 
 Tags do nicho do canal (animação + curiosidades/explicação) com o tema principal.
 
-renda extra, renda extra 2026, como ganhar dinheiro, educação financeira, dinheiro extra, histórias animadas, animação, história animada, desenho animado, curiosidades, você sabia, fatos curiosos, vídeos explicativos, finanças pessoais, dicas de dinheiro
+renda extra, renda extra 2027, como ganhar dinheiro, educação financeira, dinheiro extra, histórias animadas, animação, história animada, desenho animado, curiosidades, você sabia, fatos curiosos, vídeos explicativos, finanças pessoais, dicas de dinheiro
 
 ## Comentário fixado (sugestão)
 
