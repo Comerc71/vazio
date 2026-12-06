@@ -1,6 +1,6 @@
 # Renda extra em 2027: 10 formas reais (e os golpes para evitar)
 
-Capa: `capa-renda-extra.png` (1280×720) · Duração: 8:0X (permite anúncios no meio do vídeo)
+Capa: `capa-renda-extra.png` (1280×720) · Duração: 8:06 (permite anúncios no meio do vídeo)
 
 ## Título (escolha um)
 
@@ -24,21 +24,21 @@ E no final tem o bônus mais importante: os golpes de renda extra que mais pegam
 
 ⏱️ Capítulos
 0:00 Abertura
-0:26 O bolso do brasileiro hoje
-1:02 Nº 1 Desapego
-1:28 Nº 2 Serviços com IA
-2:08 Nº 3 Comida caseira
-2:38 Nº 4 Apps de entrega e corrida
-3:05 Nº 5 Aulas particulares
-3:35 Nº 6 Serviços na sua região
-3:56 Nº 7 Conteúdo para marcas
-4:25 Nº 8 Alugar o que fica parado
-4:50 Nº 9 Vender pela internet
-5:18 Nº 10 MEI
-6:01 Como organizar o dinheiro extra
-6:33 Como escolher a sua
-7:04 Bônus: golpes de renda extra
-7:53 Encerramento
+0:23 O bolso do brasileiro hoje
+1:00 Nº 1 Desapego
+1:26 Nº 2 Serviços com IA
+2:06 Nº 3 Comida caseira
+2:36 Nº 4 Apps de entrega e corrida
+3:03 Nº 5 Aulas particulares
+3:33 Nº 6 Serviços na sua região
+3:54 Nº 7 Conteúdo para marcas
+4:23 Nº 8 Alugar o que fica parado
+4:49 Nº 9 Vender pela internet
+5:16 Nº 10 MEI
+5:58 Como organizar o dinheiro extra
+6:31 Como escolher a sua
+7:01 Bônus: golpes de renda extra
+7:50 Encerramento
 
 📌 Números citados (os mais recentes, de dezembro de 2026)
 • Salário mínimo: R$ 1.621 (valor de 2026; o de 2027 é reajustado em janeiro)
