@@ -1,30 +1,30 @@
-# Onde deixar seu dinheiro em 2026: poupança, Tesouro, CDB ou LCI?
+# Onde deixar seu dinheiro em 2027: poupança, Tesouro, CDB ou LCI?
 
 Capa: `capa-investimentos.png` (1280×720) · Duração: 8:06 (permite anúncios no meio do vídeo)
 
 ## Título (escolha um)
 
-1. ONDE DEIXAR SEU DINHEIRO em 2026? Poupança, Tesouro, CDB ou LCI
-2. Poupança x Tesouro x CDB x LCI: qual rende MAIS em 2026?
-3. Saia da poupança: onde investir com a Selic a 13,75%
+1. ONDE DEIXAR SEU DINHEIRO em 2027? Poupança, Tesouro, CDB ou LCI
+2. Poupança x Tesouro x CDB x LCI: qual rende MAIS em 2027?
+3. Saia da poupança: onde investir em 2027 com a Selic a 13,75%
 
 ## Tema
 
-Comparação simples e atualizada (dezembro de 2026) das opções mais seguras de renda fixa no Brasil: poupança, Tesouro Selic, CDB e LCI/LCA. Mostra o Imposto de Renda, o FGC, uma simulação com R$ 1.000, a reserva de emergência e os cuidados para não cair em armadilhas. Apresentado pelo Téo, em animação no estilo dos desenhos antigos.
+Comparação simples das opções mais seguras de renda fixa no Brasil para se planejar para 2027, com os números mais recentes (dezembro de 2026): poupança, Tesouro Selic, CDB e LCI/LCA. Mostra o Imposto de Renda, o FGC, uma simulação com R$ 1.000, a reserva de emergência e os cuidados para não cair em armadilhas. Apresentado pelo Téo, em animação no estilo dos desenhos antigos.
 
 ## Descrição
 
 Seu dinheiro está parado na poupança? Talvez ele esteja rendendo bem menos do que poderia. 💸
 
-Neste vídeo, o Téo compara poupança, Tesouro Selic, CDB e LCI/LCA com os números de dezembro de 2026. Você vai entender o que é o CDI, como funciona o Imposto de Renda da renda fixa, o que o FGC protege, e ver na prática quanto R$ 1.000 rendem em um ano em cada opção.
+Neste vídeo, o Téo compara poupança, Tesouro Selic, CDB e LCI/LCA para você se planejar para 2027, com os números mais recentes. Você vai entender o que é o CDI, como funciona o Imposto de Renda da renda fixa, o que o FGC protege, e ver na prática quanto R$ 1.000 rendem em um ano em cada opção.
 
-E ainda: onde guardar a reserva de emergência, o que muda se os juros caírem em 2027 e os três cuidados para não perder dinheiro. 🛡️
+E ainda: onde guardar a reserva de emergência, o que muda se os juros caírem ao longo de 2027 e os três cuidados para não perder dinheiro. 🛡️
 
 👇 Comenta aqui: onde está o seu dinheiro hoje?
 
 ⏱️ Capítulos
 0:00 Abertura
-0:22 O cenário em dezembro de 2026
+0:22 O cenário para 2027
 0:57 O que é o CDI
 1:23 Poupança
 1:56 Tesouro Selic
@@ -39,7 +39,7 @@ E ainda: onde guardar a reserva de emergência, o que muda se os juros caírem e
 7:15 Resumo
 7:45 Encerramento
 
-📌 Números citados (dezembro de 2026)
+📌 Números citados (os mais recentes, de dezembro de 2026)
 • Selic: 13,75% ao ano · CDI: cerca de 13,65% ao ano
 • Inflação (IPCA) em 12 meses até outubro: 4,63%
 • Poupança: 0,5% ao mês + TR (cerca de 8,3% em 12 meses), isenta de IR
@@ -58,7 +58,7 @@ E ainda: onde guardar a reserva de emergência, o que muda se os juros caírem e
 
 Tags do nicho do canal (finanças explicadas em animação), sem citar detalhes do conteúdo.
 
-investimentos, educação financeira, finanças pessoais, como investir, investimentos para iniciantes, renda fixa, dinheiro, dicas de dinheiro, investir em 2026, histórias animadas, animação, desenho animado, vídeos explicativos, economia, organização financeira
+investimentos, educação financeira, finanças pessoais, como investir, investimentos para iniciantes, renda fixa, dinheiro, dicas de dinheiro, investir em 2027, histórias animadas, animação, desenho animado, vídeos explicativos, economia, organização financeira
 
 ## Comentário fixado (sugestão)
 
