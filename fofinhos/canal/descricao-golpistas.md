@@ -22,22 +22,6 @@ E fica até o final: os truques que eles usavam continuam vivos, só mudaram de 
 
 👇 Comenta aqui: qual desses golpes te deixou mais de boca aberta?
 
-⏱️ Capítulos
-0:00 Abertura
-0:19 Por que caímos em golpes?
-0:45 Nº 10
-1:27 Nº 9
-2:03 Nº 8
-2:38 Nº 7
-3:12 Nº 6
-3:43 Nº 5
-4:18 Nº 4
-4:52 Nº 3
-5:34 Nº 2
-6:16 Nº 1
-7:02 Os truques que continuam no seu celular
-7:47 Encerramento
-
 🔔 Se inscreva e ative o sininho para não perder os próximos vídeos!
 
 ⚠️ Vídeo educativo e de entretenimento, baseado em casos históricos documentados. Alguns detalhes dessas histórias são contados há décadas e podem ter sido aumentados com o tempo. Se você receber uma mensagem suspeita, desligue e confirme pelo canal oficial.
@@ -59,4 +43,3 @@ Qual foi o mais cara de pau: o homem que vendeu a Torre Eiffel duas vezes ou o q
 - #Curiosidades e #Historia são as de maior busca no nicho e aparecem acima do título.
 - #Golpes e #VoceSabia puxam quem procura histórias desse tipo.
 - #HistoriasAnimadas mantém a identidade do canal.
-- Os capítulos mostram só os números, sem os nomes, para manter a curiosidade e a retenção até o nº 1.

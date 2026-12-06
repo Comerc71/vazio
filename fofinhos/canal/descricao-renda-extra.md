@@ -22,24 +22,6 @@ E no final tem o bônus mais importante: os golpes de renda extra que mais pegam
 
 👇 Comenta aqui: qual dessas ideias você vai testar primeiro?
 
-⏱️ Capítulos
-0:00 Abertura
-0:23 O bolso do brasileiro hoje
-1:00 Nº 1 Desapego
-1:26 Nº 2 Serviços com IA
-2:06 Nº 3 Comida caseira
-2:36 Nº 4 Apps de entrega e corrida
-3:03 Nº 5 Aulas particulares
-3:33 Nº 6 Serviços na sua região
-3:54 Nº 7 Conteúdo para marcas
-4:23 Nº 8 Alugar o que fica parado
-4:49 Nº 9 Vender pela internet
-5:16 Nº 10 MEI
-5:58 Como organizar o dinheiro extra
-6:31 Como escolher a sua
-7:01 Bônus: golpes de renda extra
-7:50 Encerramento
-
 📌 Números citados (os mais recentes, de dezembro de 2026)
 • Salário mínimo: R$ 1.621 (valor de 2026; o de 2027 é reajustado em janeiro)
 • MEI: faturamento de até R$ 81 mil por ano; DAS de R$ 82,05 a R$ 87,05
@@ -68,4 +50,3 @@ Qual dessas você vai testar primeiro? E você já recebeu proposta de algum des
 - #RendaExtra e #Dinheiro são as de maior busca do tema e aparecem acima do título.
 - #EducacaoFinanceira e #MEI puxam quem pesquisa o assunto com mais profundidade.
 - #HistoriasAnimadas mantém a identidade do canal.
-- Aqui os capítulos citam os temas: em vídeo explicativo, isso ajuda a busca e o YouTube mostra os "momentos principais".

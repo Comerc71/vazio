@@ -22,23 +22,6 @@ E ainda: onde guardar a reserva de emergência, o que muda se os juros caírem a
 
 👇 Comenta aqui: onde está o seu dinheiro hoje?
 
-⏱️ Capítulos
-0:00 Abertura
-0:22 O cenário para 2027
-0:57 O que é o CDI
-1:23 Poupança
-1:56 Tesouro Selic
-2:27 Imposto de Renda
-2:56 CDB
-3:29 LCI e LCA
-4:12 Simulação com R$ 1.000
-4:52 Reserva de emergência
-5:25 E se os juros caírem?
-6:07 3 cuidados importantes
-6:47 Como começar
-7:15 Resumo
-7:45 Encerramento
-
 📌 Números citados (os mais recentes, de dezembro de 2026)
 • Selic: 13,75% ao ano · CDI: cerca de 13,65% ao ano
 • Inflação (IPCA) em 12 meses até outubro: 4,63%
@@ -69,4 +52,3 @@ E aí, seu dinheiro ainda está na poupança? Conta aqui onde você investe hoje
 - #Investimentos e #EducacaoFinanceira são as de maior busca do nicho e aparecem acima do título.
 - #RendaFixa e #Poupanca puxam quem está procurando exatamente essa comparação.
 - #HistoriasAnimadas mantém a identidade do canal.
-- Em vídeo explicativo, capítulos com os temas ajudam na busca e geram os "momentos principais" no Google.

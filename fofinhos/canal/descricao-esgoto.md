@@ -22,22 +22,6 @@ Tem coisa que pesa mais que um avião. Tem coisa que fez um bairro inteiro sair 
 
 👇 Comenta aqui: qual dessas te deixou mais chocado?
 
-⏱️ Capítulos
-0:00 Abertura
-0:18 Nº 1
-1:02 Nº 2
-1:43 Nº 3
-2:25 Nº 4
-3:04 Nº 5
-3:43 Nº 6
-4:23 Nº 7
-5:07 Nº 8
-5:46 Nº 9
-6:24 Nº 10
-6:58 Nº 11
-7:37 Bônus: o vilão que está na sua casa
-8:18 Encerramento
-
 🔔 Se inscreva e ative o sininho para não perder os próximos vídeos!
 
 ⚠️ Vídeo educativo e de humor. Nunca entre em galerias de esgoto: além de proibido, é perigoso por causa de gases tóxicos e enxurradas. E não jogue lenços umedecidos, óleo e lixo no vaso!
@@ -70,4 +54,4 @@ Vídeo completo no canal 👆
 - #Esgoto e #CoisasBizarras puxam quem pesquisa exatamente o tema do vídeo.
 - #HistoriasAnimadas reforça a identidade do canal, que fala de temas variados em animação.
 - São 5 no total: mais que isso dilui o sinal.
-- A descrição e os capítulos não citam os itens, para não estragar a surpresa e manter a retenção.
+- A descrição não cita os itens, para não estragar a surpresa e manter a retenção.

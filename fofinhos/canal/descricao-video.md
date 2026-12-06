@@ -20,23 +20,6 @@ Tem bicho que cabe na palma da mão e carrega veneno para matar mais de 20 adult
 
 👇 Comenta aqui: qual desses bichos te surpreendeu mais?
 
-⏱️ Capítulos
-0:00 Abertura
-0:10 Nº 1
-0:47 Nº 2
-1:24 Nº 3
-2:00 Nº 4
-2:36 Nº 5
-3:22 Nº 6
-4:01 Nº 7
-4:43 Nº 8
-5:26 Nº 9
-6:09 Nº 10
-6:49 Nº 11
-7:22 Nº 12
-8:02 Bônus: o mais perigoso está na sua casa
-8:45 Encerramento
-
 🔔 Se inscreva e ative o sininho para não perder os próximos vídeos!
 
 ⚠️ Este vídeo é educativo e de humor. Nunca se aproxime, toque ou alimente animais silvestres. Respeite a natureza e denuncie o tráfico de animais.
@@ -65,4 +48,4 @@ Vídeo completo com 13 bichos no canal 👆
 - #Animais é ampla e #FofinhosEPerigosos é a hashtag da série, de volume zero, mas cria uma página que reúne todos os episódios.
 - No total são 5 hashtags. Mais do que isso dilui o sinal e não ajuda a viralizar.
 - Sem acento (#VoceSabia), porque a maioria das pessoas digita assim.
-- A descrição e os capítulos não citam nenhum bicho, para não estragar a surpresa. Quem quiser descobrir precisa assistir, e isso aumenta a retenção.
+- A descrição não cita nenhum bicho, para não estragar a surpresa. Quem quiser descobrir precisa assistir, e isso aumenta a retenção.
