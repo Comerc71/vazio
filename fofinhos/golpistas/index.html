@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Os 10 golpistas mais geniais da história</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe8da,#1d1915);--ink:light-dark(#241c15,#efe6d6);--soft:light-dark(#6b5a48,#bfae98)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lora,Georgia,serif}
+.w{max-width:1180px;margin:auto;padding:clamp(14px,3vw,36px)}
+h1{font:400 clamp(26px,4.4vw,44px)/1.1 'Alfa Slab One',serif;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 16px;max-width:66ch}
+#stage{position:relative;aspect-ratio:16/9;width:100%;border-radius:10px;overflow:hidden;background:#120d08}
+#stage svg{position:absolute;inset:0;width:100%;height:100%}
+.big{position:absolute;inset:0;display:grid;place-items:center;background:#0004;border:0;cursor:pointer;color:#f3ead8;font:400 clamp(20px,4vw,38px) 'Alfa Slab One',serif}
+.big span{background:#2a1f16;padding:.4em 1.1em;border-radius:99px;border:3px solid #f3ead8}
+.big[hidden]{display:none}
+.ctl{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+button{font:700 16px Lora,serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+input[type=range]{flex:1 1 240px;accent-color:#7a5e4a;min-height:44px}
+.tm{font-variant-numeric:tabular-nums;color:var(--soft)}
+</style></head><body><div class="w">
+<h1>Os golpistas mais geniais da história</h1>
+<p class="sub">10 histórias reais de golpes absurdos, e os truques deles que continuam no seu celular. Apresentação: Lia.</p>
+<div id="stage"><button class="big" id="go"><span>▶ Assistir</span></button></div>
+<div class="ctl"><button id="pp">Pausar</button><input type="range" id="sk" min="0" max="1000" value="0" aria-label="Posição do vídeo"><span class="tm" id="tm">0:00</span></div>
+<audio id="au" src="narracao.mp3" preload="auto"></audio>
+</div>
+<script>
+{
+const TIMING={"scenes": [{"key": "abertura", "kind": "intro", "d": 28.38, "cap": [[0.5, "Oi, eu sou a Lia! Você compraria a Torre Eiffel? Pois alguém comprou.", 9.97], [10.52, "Hoje: os 10 golpistas mais geniais e caras de pau da história.", 18.32], [18.87, "E no final: os truques deles que continuam no seu celular.", 25.83]]}, {"key": "porque", "kind": "topic", "d": 20.03, "cap": [[0.5, "Por que pessoas inteligentes caem em golpes? Golpistas atacam as emoções.", 8.72], [9.27, "Ganância, medo, vaidade e pressa: elas aparecem em todas as histórias de hoje.", 17.48]]}, {"key": "cardiff", "kind": "topic", "d": 41.73, "cap": [[0.5, "Nº 10: em 1869, nos EUA, operários encontraram um \"gigante petrificado\".", 11.22], [11.77, "Multidões pagaram para ver. Mas ele tinha sido esculpido e enterrado de propósito.", 21.23], [21.78, "O autor, George Hull, queria mostrar como as pessoas acreditam em tudo, e faturou alto.", 30.42], [30.97, "Um empresário de circo fez uma cópia do falso, e ela também lotou!", 39.18]]}, {"key": "vips", "kind": "topic", "d": 30.47, "cap": [[0.5, "Nº 9: em 2001, no carnaval do Recife, um rapaz fingiu ser filho do dono de uma companhia aérea.", 12.47], [13.02, "Ganhou camarote, festa, bajulação e até entrevista na TV.", 20.4], [20.95, "Era Marcelo Nascimento da Rocha. A história virou filme.", 27.92]]}, {"key": "delvey", "kind": "topic", "d": 37.15, "cap": [[0.5, "Nº 8: Anna Sorokin se dizia uma milionária alemã chamada Anna Delvey.", 8.3], [8.85, "Hotéis de luxo, festas exclusivas e até um pedido de empréstimo milionário.", 17.07], [17.62, "Numa viagem ao Marrocos, deixou uma amiga com uma conta de mais de US$ 60 mil.", 25.0], [25.55, "Tudo com cheques sem fundo. Em 2019 foi condenada, e a história virou série.", 34.6]]}, {"key": "diarios", "kind": "topic", "d": 34.65, "cap": [[0.5, "Nº 7: em 1983, uma revista alemã anunciou os \"diários secretos de Hitler\".", 12.05], [12.6, "A revista pagou cerca de 9 milhões de marcos por 60 cadernos.", 17.9], [18.45, "Eram falsificações de Konrad Kujau: papel e cola de depois da guerra.", 27.5], [28.05, "Um dos maiores vexames da história do jornalismo.", 32.1]]}, {"key": "poyais", "kind": "topic", "d": 29.63, "cap": [[0.5, "Nº 6: nos anos 1820, Gregor MacGregor anunciou em Londres um país rico chamado Poyais.", 12.88], [13.43, "Vendeu terras, títulos e até imprimiu dinheiro do país imaginário.", 18.32], [18.87, "Centenas de colonos viajaram e só encontraram mata fechada. Muitos morreram.", 27.08]]}, {"key": "parker", "kind": "topic", "d": 37.15, "cap": [[0.5, "Nº 5: George Parker vendia monumentos de Nova York que não eram dele.", 7.88], [8.43, "A favorita: a Ponte do Brooklyn. Prometia que o comprador cobraria pedágio.", 16.23], [16.78, "Dizem que a vendeu várias vezes. Em 1928, pegou prisão perpétua.", 27.08], [27.63, "Contam que a polícia tirou da ponte compradores montando cabines de pedágio!", 34.6]]}, {"key": "abagnale", "kind": "topic", "d": 30.88, "cap": [[0.5, "Nº 4: Frank Abagnale dizia ter se passado por piloto, médico e advogado.", 10.8], [11.35, "A história virou o filme \"Prenda-me se For Capaz\".", 17.48], [18.03, "Pesquisas mostram que boa parte nunca aconteceu: o golpe pode ter sido a própria história.", 28.33]]}, {"key": "ponzi", "kind": "topic", "d": 44.23, "cap": [[0.5, "Nº 3: em 1920, Charles Ponzi prometia 50% de lucro em 45 dias.", 13.3], [13.85, "Ele pagava os antigos com o dinheiro dos novos investidores.", 21.23], [21.78, "A desculpa: cupons postais internacionais trocados por selos em outros países.", 32.92], [33.47, "Quando parou de entrar gente, desmoronou. Daí o nome \"esquema Ponzi\".", 41.68]]}, {"key": "madoff", "kind": "topic", "d": 43.42, "cap": [[0.5, "Nº 2: Bernie Madoff era respeitadíssimo e chegou a presidir a Nasdaq.", 9.97], [10.52, "Por décadas, mostrou lucros estáveis. Era um esquema Ponzi gigante.", 17.07], [17.62, "Em 2008, as contas mostravam cerca de US$ 65 bilhões que não existiam.", 27.92], [28.47, "Condenado a 150 anos de prisão.", 32.93], [33.48, "Quem o denunciou foram os próprios filhos, após a confissão.", 40.87]]}, {"key": "lustig", "kind": "topic", "d": 43.4, "cap": [[0.5, "Nº 1: em 1925, a Torre Eiffel precisava de reformas caras, e os jornais falavam disso.", 13.72], [14.27, "Victor Lustig fingiu ser do governo e ofereceu a torre a comerciantes de sucata.", 24.15], [24.7, "Um deles pagou. Envergonhado, o comprador nem foi à polícia.", 33.33], [33.88, "E Lustig ainda voltou a Paris para tentar vender a torre de novo!", 40.85]]}, {"key": "truques", "kind": "topic", "d": 35.48, "cap": [[0.5, "Os truques deles continuam vivos, só mudaram de roupa.", 6.22], [6.77, "1. Falsa autoridade: hoje fingem ser do banco, da polícia ou da entrega.", 16.65], [17.2, "2. Urgência: \"decida agora, é segredo\".", 22.92], [23.47, "3. Bom demais para ser verdade? Provavelmente não é.", 32.93]]}, {"key": "fim", "kind": "outro", "d": 20.45, "cap": [[0.5, "Qual desses golpes te deixou de boca aberta?", 5.8], [6.35, "Like, inscreva-se e mande para aquele amigo que acredita em tudo. Até a próxima!", 15.4]]}], "env": ""};
+const SC=TIMING.scenes, ENV=TIMING.env||'';
+const INK='#211912',PAP='#ebe1cd',SKIN='#efe5d3',HAIR='#4a372b',HAIRD='#2f2219',VEST='#7a5e4a',VESTD='#5e4637',RED='#9c3b2e',BLU='#d8bfa0',CARD='#f4ecdb';
+const P=(t,a,b)=>Math.max(0,Math.min(1,(t-a)/(b-a)));
+const E=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+const BK=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const L=(a,b,x)=>a+(b-a)*x;
+const O=(w=7)=>`stroke="${INK}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const hose=(d,w,c=SKIN)=>`<path d="${d}" fill="none" ${O(w+14)}/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const g=(x,y,s,inner,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${inner}</g>`;
+function wrap(s,n){const w=String(s).split(' ');const out=[];let c='';w.forEach(x=>{if((c+' '+x).trim().length>n){out.push(c.trim());c=x}else c+=' '+x});if(c.trim())out.push(c.trim());return out}
+/* ---------- hands (wrist at 0,0, pointing up) ---------- */
+const H_OPEN=`<path d="M-22 0C-26-20-30-34-46-50C-56-60-48-74-35-65L-22-50C-24-70-22-100-16-116C-12-129 3-127 3-112L5-82C7-104 11-124 19-130C29-137 38-127 33-112L23-80C31-98 39-112 47-112C57-112 60-100 54-90C46-50 36-16 22 0Z" fill="${SKIN}" ${O(6.5)}/><path d="M-6-82L-4-58M21-80L17-58" fill="none" ${O(4)}/><path d="M-14-34Q0-24 14-36" fill="none" ${O(3.5)}/>`;
+const FIST=`<path d="M-24 0C-32-20-32-52-20-64C-8-74 20-74 30-60C38-46 36-18 24 0Z" fill="${SKIN}" ${O(6.5)}/>`;
+const H_POINT=`${hose('M-8-62L-8-122',17)}${FIST}<path d="M-26-40C-10-30 8-34 16-46" fill="none" ${O(5)}/><path d="M6-62L8-48M20-58L22-46" fill="none" ${O(4)}/>`;
+const H_THUMB=`${hose('M-22-50L-30-104',18)}<path d="M-24 0C-32-20-32-52-20-64C-8-74 20-74 30-60C38-46 36-18 24 0Z" fill="${SKIN}" ${O(6.5)}/><path d="M-14-44H24M-14-26H26M-12-10H20" fill="none" ${O(4)}/>`;
+const HANDS={open:H_OPEN,point:H_POINT,thumb:H_THUMB};
+/* arm poses: th1 upper arm (deg, from horizontal, + down), th2 forearm (deg from vertical up, + toward right) */
+const POSE={present:{a:44,b:62,h:'open',r:.7},wave:{a:28,b:14,h:'open',r:.7},point:{a:-6,b:84,h:'point',r:1},thumb:{a:40,b:8,h:'thumb',r:0},rest:{a:72,b:150,h:'open',r:.9}};
+function eye(cx,cy,rx,ry,st,px,py,side){
+  if(st.closed>0.8) return st.happy?`<path d="M${cx-rx} ${cy+6}Q${cx} ${cy-22} ${cx+rx} ${cy+6}" fill="none" ${O(7)}/>`:`<path d="M${cx-rx} ${cy}Q${cx} ${cy+14} ${cx+rx} ${cy}" fill="none" ${O(7)}/>`;
+  const o=1-st.closed, w=st.wide;
+  const RY=ry*o*(1+w*.12), RX=rx*(1+w*.1), pr=1-w*.45;
+  return `<ellipse cx="${cx}" cy="${cy}" rx="${RX}" ry="${Math.max(3,RY)}" fill="#fbf6ec" ${O(6.5)}/>
+  ${o>.25?`<ellipse cx="${cx+px}" cy="${cy+py*o}" rx="${12.5*pr}" ry="${Math.min(21*pr,RY*.55)}" fill="${INK}"/><ellipse cx="${cx+px+4}" cy="${cy+py*o-8*o}" rx="3.5" ry="5" fill="#fbf6ec"/>`:''}`;
+}
+/* ---------- Téo ---------- */
+function teo(t,A){
+  const bob=Math.sin(t*2.4)*3+(A.laugh?Math.abs(Math.sin(t*14))*-9:0)+A.take*-22;
+  const tilt=Math.sin(t*1.2)*3+(A.talk?Math.sin(t*3.1)*2.5:0)+(A.laugh?-5:0)+A.take*-3+A.worry*2;
+  const hairJ=A.take*26+(A.laugh?Math.abs(Math.sin(t*14))*6:0);
+  const S=[762,532];
+  const a=A.th1*Math.PI/180, El=[S[0]+Math.cos(a)*118,S[1]+Math.sin(a)*118];
+  const b=A.th2*Math.PI/180, W=[El[0]+Math.sin(b)*150,El[1]-Math.cos(b)*150];
+  const hr=A.th2*A.hr+A.hrot;
+  const m=A.m;
+  const hd=`translate(0 ${bob+30}) rotate(${tilt} 615 430) translate(615 430) scale(1.1) translate(-615 -430)`;
+  const brL=A.brow, wr=A.worry*12;
+  const mouthD=`M560 332Q626 ${356-A.worry*10} 694 324C686 ${338+62*m} 640 ${352+66*m} 610 ${350+60*m}C582 ${348+50*m} 566 ${340+30*m} 560 332Z`;
+  const mlines=A.waveA>.6?[0,1,2].map(i=>`<path d="M${W[0]+(i-1)*70} ${W[1]-150-(i==1?18:0)}q${(i-1)*10} -16 ${(i-1)*18} -26" fill="none" ${O(5)} opacity="${.4+.6*Math.abs(Math.sin(t*19+i))}"/>`).join(''):'';
+  const takeL=A.take>.2?[...Array(7)].map((_,i)=>{const q=(-160+i*23)*Math.PI/180,r1=235,r2=235+40*A.take;return `<path d="M${615+Math.cos(q)*r1} ${250+Math.sin(q)*r1}L${615+Math.cos(q)*r2} ${250+Math.sin(q)*r2}" ${O(7)}/>`}).join(''):'';
+  const sweat=A.worry>.4?`<path d="M772 ${200+bob}c-10 16-10 26 0 28c10-2 10-12 0-28Z" fill="#fbf6ec" ${O(4.5)} opacity="${A.worry}"/>`:'';
+  const TOR='M462 1300L478 562C484 502 524 472 584 458Q626 490 668 458C730 472 770 506 778 562L796 1300Z';
+  return `${takeL}
+  <g transform="${hd}"><path d="M478 250C470 150 540 96 630 96C722 96 782 152 776 256C752 236 506 234 478 250Z" fill="${HAIR}" ${O(7.5)}/></g>
+  ${hose('M508 600Q494 668 486 1300',40)}
+  <path d="M594 380L592 500M646 380L648 500" ${O(6.5)}/><rect x="595" y="380" width="50" height="120" fill="${SKIN}"/>
+  <path d="${TOR}" fill="${PAP}"/>
+  <path d="M462 1300L478 562C484 502 524 472 584 458L624 572L628 1300Z" fill="${VEST}"/><path d="M668 458C730 472 770 506 778 562L796 1300L628 1300L632 572Z" fill="${VEST}"/>
+  <path d="M584 458L624 572L628 1300M668 458L632 572" fill="none" ${O(5.5)}/>
+  ${[612,664,716].map(y=>`<circle cx="644" cy="${y}" r="6.5" fill="${PAP}" ${O(4)}/>`).join('')}
+  <path d="M520 600Q548 606 570 600M690 600Q716 606 742 600" fill="none" stroke="${VESTD}" stroke-width="5" stroke-linecap="round"/>
+  <path d="${TOR}" fill="none" ${O(7.5)}/>
+  <path d="M588 458L608 494L626 470ZM664 458L644 494L626 470Z" fill="#fbf6ec" ${O(5)}/>
+  <g transform="translate(626 478) rotate(${Math.sin(t*2)*4})"><path d="M0 0L-34-16L-34 16ZM0 0L34-16L34 16Z" fill="${HAIRD}" ${O(5)}/><circle r="8" fill="${HAIRD}" ${O(4.5)}/><circle cx="-20" cy="-2" r="3" fill="${PAP}"/><circle cx="22" cy="3" r="3" fill="${PAP}"/></g>
+  <path d="M520 474C482 496 466 546 470 606L540 616C540 568 546 526 566 496" fill="${PAP}" ${O(6.5)}/>
+  ${hose(`M${S[0]} ${S[1]}Q${El[0]+(A.th1>60?20:0)} ${El[1]+20} ${El[0]} ${El[1]}T${W[0]} ${W[1]}`,38)}
+  <g transform="translate(${W[0]} ${W[1]}) rotate(${hr}) scale(1.25)">${HANDS[A.hand]}</g>${mlines}
+  <path d="M730 474C776 490 806 530 814 582L752 610C748 568 738 530 718 506" fill="${PAP}" ${O(6.5)}/>
+  <g transform="${hd}">
+   <path d="M492 244C450 232 440 308 490 320" fill="${SKIN}" ${O(6.5)}/><path d="M484 262C468 268 470 296 488 298" fill="none" ${O(4.5)}/>
+   <path d="M482 250C480 160 546 110 626 110C710 110 762 170 762 256C762 342 714 406 638 414C556 420 486 350 482 250Z" fill="${SKIN}" ${O(7.5)}/>
+   <ellipse cx="545" cy="320" rx="22" ry="11" fill="${BLU}" opacity=".45"/><ellipse cx="722" cy="314" rx="16" ry="9" fill="${BLU}" opacity=".45"/>
+   <path d="M542 ${192-brL+wr*.2}Q572 ${172-brL-wr*.6} 606 ${186-brL+wr}M646 ${184-brL+wr}Q674 ${166-brL-wr*.6} 702 ${180-brL+wr*.2}" fill="none" ${O(10)}/>
+   ${eye(574,254,33,46,{closed:A.closeL,wide:A.take,happy:A.laugh},A.px,8,-1)}${eye(672,252,29,43,{closed:A.closeR,wide:A.take,happy:A.laugh||A.winkR},A.px,8,1)}
+   <path d="M622 306C612 284 642 276 655 292C666 306 652 326 630 320" fill="${SKIN}" ${O(6.5)}/>
+   <path d="${mouthD}" fill="#2a1a12" ${O(6.5)}/>
+   <clipPath id="mc"><path d="${mouthD}"/></clipPath>
+   <g clip-path="url(#mc)"><path d="M560 330Q626 356 696 322L696 ${342+8*m}Q626 ${374+8*m} 560 ${348+6*m}Z" fill="#fbf6ec"/><ellipse cx="606" cy="${360+66*m}" rx="40" ry="${16+26*m}" fill="#a0685a"/></g>
+   <path d="M560 332Q626 ${356-A.worry*10} 694 324" fill="none" ${O(6.5)}/>
+   <path d="M552 324q4 12 14 12M700 316q-2 12 -14 14" fill="none" ${O(4.5)}/>
+   <path d="M486 236L490 300L502 298L500 240Z" fill="${HAIR}" ${O(5)}/>
+   <g transform="translate(0 ${-hairJ})">
+    <path d="M484 236C468 152 520 96 596 88C632 58 716 54 760 94C792 124 794 182 774 236C762 204 748 190 728 182C734 160 724 144 706 138C688 164 640 172 592 162C556 178 518 200 484 236Z" fill="${HAIR}" ${O(7.5)}/>
+    <path d="M596 88C616 46 694 36 724 70C700 64 676 70 662 88" fill="${HAIR}" ${O(6.5)}/>
+    <path d="M540 140C580 116 640 106 700 112M600 76C630 62 670 60 700 70" fill="none" stroke="${HAIRD}" stroke-width="5" stroke-linecap="round"/>
+   </g>
+  </g>${sweat}`;
+}
+/* ---------- icons (centered at 0,0, ~ 180px) ---------- */
+const IC={
+ billsfx:lt=>[...Array(9)].map((_,i)=>{const x=690+((i*137)%540),y=-60+((lt*90+i*83)%800),r=(lt*60+i*40)%360;return `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-34" y="-17" width="68" height="34" rx="4" fill="#cfe0b0" ${O(4)}/><circle r="9" fill="none" stroke="${INK}" stroke-width="3"/></g>`}).join(''),
+ wallet:t=>`<rect x="-80" y="-50" width="160" height="110" rx="16" fill="${VEST}" ${O(6)}/><path d="M-80-30H50C66-30 80-16 80 0" fill="none" ${O(5)}/><rect x="20" y="-6" width="64" height="40" rx="10" fill="${CARD}" ${O(5)}/><circle cx="44" cy="14" r="8" fill="${INK}"/>${[0,1,2].map(i=>{const y=-110+((t*60+i*40)%80);return `<g transform="translate(${-40+i*34} ${y})"><ellipse rx="18" ry="18" fill="#e6c97a" ${O(5)}/><text y="7" text-anchor="middle" font-family="Alfa Slab One" font-size="18" fill="${INK}">$</text></g>`}).join('')}`,
+ box:t=>`<g transform="rotate(${Math.sin(t*2)*3})"><path d="M-80-20L0-50L80-20L80 60L0 90L-80 60Z" fill="#d9b98c" ${O(6)}/><path d="M-80-20L0 10L80-20M0 10V90" fill="none" ${O(5)}/><path d="M-80-20L-110-50L-30-80L0-50M80-20L110-50L30-80L0-50" fill="#e6cba2" ${O(5)}/></g><g transform="translate(70 -70) rotate(${20+Math.sin(t*4)*14})"><path d="M0 0L40 0L56 22L40 44L0 44Z" fill="${CARD}" ${O(5)}/><circle cx="40" cy="22" r="5" fill="${INK}"/><text x="18" y="30" text-anchor="middle" font-family="Alfa Slab One" font-size="20" fill="${INK}">R$</text><path d="M-26-30L0 22" stroke="${INK}" stroke-width="3"/></g>`,
+ laptop:t=>`<path d="M-90-80H90V40H-90Z" fill="${VEST}" ${O(6)}/><rect x="-74" y="-66" width="148" height="92" fill="${CARD}" ${O(4)}/><path d="M-110 40H110L96 66H-96Z" fill="#cbb393" ${O(6)}/><text y="0" text-anchor="middle" font-family="Alfa Slab One" font-size="44" fill="${INK}">IA</text>${[[60,-100],[96,-60],[-92,-104]].map(([x,y],i)=>{const s=.6+.4*Math.abs(Math.sin(t*3+i*2));return g(x,y,s,`<path d="M0-18L5-5 18 0 5 5 0 18-5 5-18 0-5-5Z" fill="#e6c97a" ${O(3.5)}/>`)}).join('')}`,
+ food:t=>`${[0,1,2].map(i=>`<path d="M${-40+i*40} -60q-14 -20 0 -40q14 -20 0 -40" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round" opacity="${.3+.5*Math.abs(Math.sin(t*2+i))}" transform="translate(0 ${-((t*20+i*10)%20)})"/>`).join('')}<path d="M-100-40H100L88 60H-88Z" fill="#cbb393" ${O(6)}/><path d="M-110-48H110V-30H-110Z" fill="${VEST}" ${O(6)}/><path d="M-60 0H60M-40 26H40" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`,
+ moto:t=>`<g transform="translate(${Math.sin(t*3)*4} 0)">${[-70,70].map(x=>`<g transform="translate(${x} 50) rotate(${t*400})"><circle r="30" fill="${CARD}" ${O(7)}/><path d="M-26 0H26M0-26V26" stroke="${INK}" stroke-width="4"/></g>`).join('')}<path d="M-70 50L-30 0H40L70 50M40 0L60-40H80" fill="none" ${O(8)}/><path d="M-50 0H40L30 30H-40Z" fill="${VEST}" ${O(6)}/><rect x="-100" y="-70" width="70" height="64" rx="6" fill="#d9b98c" ${O(6)}/><path d="M-100-50H-30" stroke="${INK}" stroke-width="4"/>${[0,1,2].map(i=>`<path d="M${-150-i*14} ${-20+i*24}h${-30+i*6}" stroke="${INK}" stroke-width="5" stroke-linecap="round" opacity="${.4+.4*Math.sin(t*9+i)}"/>`).join('')}</g>`,
+ board:t=>`<rect x="-100" y="-80" width="200" height="140" rx="8" fill="#4a3c30" ${O(7)}/><rect x="-100" y="-80" width="200" height="140" rx="8" fill="none" stroke="#a88a66" stroke-width="10" transform="scale(.92)"/><text x="-60" y="-10" font-family="Alfa Slab One" font-size="40" fill="#efe6d6">A B C</text><path d="M-60 24Q0 ${10+Math.sin(t*4)*6} 60 24" fill="none" stroke="#efe6d6" stroke-width="5" stroke-linecap="round"/><path d="M-40 60L-60 110M40 60L60 110" ${O(7)}/>`,
+ tools:t=>`<g transform="rotate(${-30+Math.sin(t*3)*8})"><rect x="-10" y="-20" width="20" height="130" rx="8" fill="#b08860" ${O(6)}/><path d="M-50-60H50V-20H-50Z" fill="#8f8f8f" ${O(6)}/></g><g transform="rotate(${35-Math.sin(t*3)*8})"><rect x="-10" y="-40" width="20" height="140" rx="10" fill="#9a9a9a" ${O(6)}/><path d="M-30-90C-40-60-20-40 0-40C20-40 40-60 30-90L14-60H-14Z" fill="#9a9a9a" ${O(6)}/></g>`,
+ phone:t=>`<rect x="-60" y="-110" width="120" height="210" rx="20" fill="${VEST}" ${O(7)}/><rect x="-48" y="-90" width="96" height="160" rx="8" fill="${CARD}" ${O(4)}/><circle cx="0" cy="88" r="7" fill="${CARD}"/><circle cx="-22" cy="-66" r="10" fill="${RED}" opacity="${Math.sin(t*6)>0?1:.25}"/><text x="-6" y="-60" font-family="Alfa Slab One" font-size="16" fill="${INK}">REC</text><path d="M-24-20L30 10L-24 40Z" fill="${INK}"/>`,
+ key:t=>`<path d="M-100 40L-40-20L20 40V100H-100Z" fill="#d9b98c" ${O(6)}/><rect x="-60" y="56" width="34" height="44" fill="${VEST}" ${O(5)}/><g transform="translate(60 -10) rotate(${Math.sin(t*3)*18})"><path d="M0-80V20" ${O(5)}/><circle cx="0" cy="40" r="22" fill="#e6c97a" ${O(6)}/><circle cx="0" cy="40" r="8" fill="${CARD}" ${O(4)}/><path d="M0 62V130M0 100H18M0 118H14" fill="none" ${O(8)}/></g>`,
+ cart:t=>`<path d="M-120-60H-90L-60 50H70L90-30H-80" fill="none" ${O(8)}/>${[-40,50].map(x=>`<circle cx="${x}" cy="80" r="16" fill="${CARD}" ${O(6)}/>`).join('')}<g transform="translate(0 ${-30-Math.abs(Math.sin(t*4))*30})"><path d="M-40-40H40V30H-40Z" fill="#d9b98c" ${O(6)}/><path d="M-40-20H40M0-40V30" stroke="${INK}" stroke-width="4"/></g>`,
+ mei:t=>`<rect x="-100" y="-100" width="130" height="170" rx="6" fill="${CARD}" ${O(6)}/><text x="-35" y="-56" text-anchor="middle" font-family="Alfa Slab One" font-size="28" fill="${INK}">CNPJ</text><path d="M-80-30H10M-80-6H10M-80 18H-10" stroke="${INK}" stroke-width="4" stroke-linecap="round"/><g transform="translate(-20 40) rotate(-14) scale(${1+.15*Math.max(0,Math.sin(t*2))})"><rect x="-44" y="-18" width="88" height="36" rx="6" fill="none" stroke="${RED}" stroke-width="5"/><text y="9" text-anchor="middle" font-family="Alfa Slab One" font-size="20" fill="${RED}">MEI OK</text></g><g transform="translate(70 40)"><ellipse rx="54" ry="44" fill="#e3b5a0" ${O(6)}/><circle cx="34" cy="-8" r="5" fill="${INK}"/><path d="M-16-44H16" stroke="${INK}" stroke-width="6" stroke-linecap="round"/><path d="M-30 40V58M30 40V58" ${O(9)}/></g><g transform="translate(70 ${-30-((t*50)%40)})"><ellipse rx="14" ry="14" fill="#e6c97a" ${O(4.5)}/></g>`,
+ check:t=>`<rect x="-90" y="-100" width="180" height="200" rx="10" fill="${CARD}" ${O(6)}/>${[0,1,2].map(i=>`<rect x="-66" y="${-70+i*56}" width="30" height="30" rx="5" fill="none" ${O(5)}/><path d="M-60 ${-56+i*56}l8 10 18-22" fill="none" stroke="${RED}" stroke-width="7" stroke-linecap="round" opacity="${Math.sin(t*1.5-i)>-.2?1:0}"/><path d="M-20 ${-55+i*56}H60" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`).join('')}`,
+ alert:t=>`<g transform="rotate(${Math.sin(t*16)*4})"><path d="M0-110L110 80H-110Z" fill="#e6c97a" ${O(8)}/><text y="56" text-anchor="middle" font-family="Alfa Slab One" font-size="120" fill="${INK}">!</text></g>`,
+ bell:t=>`<g transform="translate(0 -20) rotate(${Math.sin(t*10)*14})"><path d="M-70 50C-60 20-60-40-30-60C-10-74 10-74 30-60C60-40 60 20 70 50Z" fill="#e6c97a" ${O(7)}/><path d="M-80 50H80" ${O(8)}/><circle cy="66" r="14" fill="#e6c97a" ${O(6)}/></g>`,
+};
+/* ---------- card config ---------- */
+const LHAIR='#5e4637',LHAIRD='#3f2e24',STR='#c9b393';
+function lia(t,A){
+  const bob=Math.sin(t*2.4)*3+(A.laugh?Math.abs(Math.sin(t*14))*-9:0)+A.take*-22;
+  const tilt=Math.sin(t*1.2)*3+(A.talk?Math.sin(t*3.1)*2.5:0)+(A.laugh?-5:0)+A.take*-3+A.worry*2;
+  const hairJ=A.take*28+(A.laugh?Math.abs(Math.sin(t*14))*7:0), sw=Math.sin(t*1.25-.7)*5;
+  const S=[762,532];
+  const a=A.th1*Math.PI/180, El=[S[0]+Math.cos(a)*118,S[1]+Math.sin(a)*118];
+  const b=A.th2*Math.PI/180, W=[El[0]+Math.sin(b)*150,El[1]-Math.cos(b)*150];
+  const hr=A.th2*A.hr+A.hrot, m=A.m;
+  const hd=`translate(0 ${bob+30}) rotate(${tilt} 615 430) translate(615 430) scale(1.1) translate(-615 -430)`;
+  const brL=A.brow, wr=A.worry*12;
+  const mouthD=`M560 332Q626 ${356-A.worry*10} 694 324C686 ${338+62*m} 640 ${352+66*m} 610 ${350+60*m}C582 ${348+50*m} 566 ${340+30*m} 560 332Z`;
+  const mlines=A.waveA>.6?[0,1,2].map(i=>`<path d="M${W[0]+(i-1)*70} ${W[1]-150-(i==1?18:0)}q${(i-1)*10} -16 ${(i-1)*18} -26" fill="none" ${O(5)} opacity="${.4+.6*Math.abs(Math.sin(t*19+i))}"/>`).join(''):'';
+  const takeL=A.take>.2?[...Array(7)].map((_,i)=>{const q=(-160+i*23)*Math.PI/180,r1=240,r2=240+40*A.take;return `<path d="M${615+Math.cos(q)*r1} ${250+Math.sin(q)*r1}L${615+Math.cos(q)*r2} ${250+Math.sin(q)*r2}" ${O(7)}/>`}).join(''):'';
+  const sweat=A.worry>.4?`<path d="M772 ${200+bob}c-10 16-10 26 0 28c10-2 10-12 0-28Z" fill="#fbf6ec" ${O(4.5)} opacity="${A.worry}"/>`:'';
+  const TOR='M462 1300L478 562C484 502 524 472 584 458Q626 490 668 458C730 472 770 506 778 562L796 1300Z';
+  const lash=(cx,cy,rx,ry,side,cl)=>cl>.6?'':[0,1,2].map(i=>`<path d="M${cx+side*(rx*.55+i*7)} ${cy-ry*(1-cl)*.86+i*7}l${side*(9+i)} ${-10+i*3}" ${O(4)}/>`).join('');
+  return `${takeL}
+  <g transform="${hd}">
+   <path d="M466 236C446 124 556 70 640 74C744 80 794 162 784 262C780 330 794 ${376+sw} ${772-sw} ${412-hairJ*.2}C746 424 722 404 720 384L540 384C522 412 ${476+sw} 424 ${454+sw} ${402-hairJ*.2}C436 362 462 322 466 236Z" fill="${LHAIR}" ${O(7.5)}/>
+   <path d="M478 300C470 340 468 370 ${470+sw} ${396-hairJ*.2}M760 300C770 340 772 370 ${768-sw} ${398-hairJ*.2}" fill="none" stroke="${LHAIRD}" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  ${hose('M508 600Q494 668 486 1300',40)}
+  <path d="M594 380L592 500M646 380L648 500" ${O(6.5)}/><rect x="595" y="380" width="50" height="120" fill="${SKIN}"/>
+  <clipPath id="ltor"><path d="${TOR}"/></clipPath>
+  <path d="${TOR}" fill="${PAP}"/><g clip-path="url(#ltor)">${[...Array(24)].map((_,i)=>`<rect x="440" y="${492+i*34}" width="380" height="15" fill="${STR}"/>`).join('')}</g>
+  <path d="${TOR}" fill="none" ${O(7.5)}/>
+  <path d="M584 458Q626 490 668 458M590 468Q626 500 662 468" fill="none" ${O(5)}/>
+  <path d="M520 474C482 496 466 546 470 606L540 616C540 568 546 526 566 496" fill="${PAP}" ${O(6.5)}/>
+  ${hose(`M${S[0]} ${S[1]}Q${El[0]+(A.th1>60?20:0)} ${El[1]+20} ${El[0]} ${El[1]}T${W[0]} ${W[1]}`,38)}
+  <g transform="translate(${W[0]} ${W[1]}) rotate(${hr}) scale(1.25)">${HANDS[A.hand]}</g>${mlines}
+  <path d="M730 474C776 490 806 530 814 582L752 610C748 568 738 530 718 506" fill="${PAP}" ${O(6.5)}/>
+  <g transform="${hd}">
+   <path d="M492 248C455 238 446 302 490 314" fill="${SKIN}" ${O(6.5)}/><path d="M484 264C470 270 472 292 488 294" fill="none" ${O(4.5)}/>
+   <path d="M482 250C480 160 546 110 626 110C710 110 762 170 762 256C762 346 706 412 630 414C546 416 484 346 482 250Z" fill="${SKIN}" ${O(7.5)}/>
+   <ellipse cx="545" cy="318" rx="24" ry="13" fill="${BLU}" opacity=".7"/><ellipse cx="722" cy="312" rx="18" ry="11" fill="${BLU}" opacity=".7"/>
+   <path d="M544 ${190-brL+wr*.2}Q574 ${172-brL-wr*.6} 604 ${186-brL+wr}M648 ${184-brL+wr}Q674 ${168-brL-wr*.6} 700 ${180-brL+wr*.2}" fill="none" ${O(7)}/>
+   ${eye(574,252,34,48,{closed:A.closeL,wide:A.take,happy:A.laugh},A.px,8,-1)}${lash(574,252,34,48,-1,A.closeL)}
+   ${eye(672,250,30,45,{closed:A.closeR,wide:A.take,happy:A.laugh||A.winkR},A.px,8,1)}${lash(672,250,30,45,1,A.closeR)}
+   <path d="M624 304C616 286 640 278 652 292C662 304 650 322 632 318" fill="${SKIN}" ${O(6)}/>
+   <path d="${mouthD}" fill="#2a1a12" ${O(6.5)}/>
+   <clipPath id="lmc"><path d="${mouthD}"/></clipPath>
+   <g clip-path="url(#lmc)"><path d="M560 330Q626 356 696 322L696 ${342+8*m}Q626 ${374+8*m} 560 ${348+6*m}Z" fill="#fbf6ec"/><ellipse cx="606" cy="${360+66*m}" rx="40" ry="${16+26*m}" fill="#a0685a"/></g>
+   <path d="M560 332Q626 ${356-A.worry*10} 694 324" fill="none" ${O(6.5)}/>
+   <path d="M552 324q4 12 14 12M700 316q-2 12 -14 14" fill="none" ${O(4.5)}/>
+   <g transform="translate(0 ${-hairJ})">
+    <path d="M490 230C478 140 560 92 650 98C732 104 778 162 772 232C756 198 738 184 716 178C702 202 668 210 642 192C620 208 584 214 560 194C540 210 514 214 490 230Z" fill="${LHAIR}" ${O(7.5)}/>
+    <path d="M560 130C600 112 660 108 710 124M590 154C630 140 680 140 724 152" fill="none" stroke="${LHAIRD}" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(548 104) rotate(${-22+Math.sin(t*3)*4})">
+     <path d="M0 0C-30-34-74-20-66 8C-60 30-24 22 0 0ZM0 0C30-34 74-20 66 8C60 30 24 22 0 0Z" fill="${PAP}" ${O(6.5)}/>
+     ${[[-40,-4],[-24,8],[38,-6],[50,8],[22,6]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="${INK}"/>`).join('')}
+     <ellipse rx="14" ry="12" fill="${PAP}" ${O(6.5)}/>
+    </g>
+   </g>
+  </g>${sweat}`;
+}
+Object.assign(IC,{
+ giant:t=>`<g transform="rotate(${Math.sin(t*1.5)*2})"><ellipse cx="0" cy="40" rx="140" ry="22" fill="#a88a66" ${O(5)}/><path d="M-120 30C-120 0-90-10-60-6L60-10C90-14 120 0 118 26C90 40-90 44-120 30Z" fill="#c9b8a0" ${O(6)}/><circle cx="-100" cy="0" r="30" fill="#c9b8a0" ${O(6)}/><path d="M-110-6h8M-94-6h8M-108 12q8 6 16 0" fill="none" ${O(4)}/><path d="M-40 8h40M20 6h40" stroke="${INK}" stroke-width="3"/></g><g transform="translate(70 -70)"><rect x="-44" y="-26" width="88" height="40" rx="6" fill="${CARD}" ${O(4)}/><text y="2" text-anchor="middle" font-family="Alfa Slab One" font-size="18" fill="${RED}">FALSO!</text></g>`,
+ mask:t=>`<g transform="rotate(${Math.sin(t*2)*6})"><path d="M-110-30C-80-60-30-50 0-30C30-50 80-60 110-30C112 20 70 50 30 30C16 22 8 10 0 10C-8 10-16 22-30 30C-70 50-112 20-110-30Z" fill="#e6c97a" ${O(7)}/><ellipse cx="-50" cy="-10" rx="22" ry="14" fill="${INK}"/><ellipse cx="50" cy="-10" rx="22" ry="14" fill="${INK}"/>${[0,1,2].map(i=>`<path d="M${60+i*18} -40q${20+i*6} -60 ${50+i*10} -70" fill="none" stroke="${['#c46a5a','#7a9a6a','#7a7ab0'][i]}" stroke-width="8" stroke-linecap="round"/>`).join('')}</g><path d="M0 40V120" ${O(6)}/>`,
+ bag:t=>`<path d="M-60-30C-60-90 60-90 60-30" fill="none" ${O(9)}/><path d="M-100-30H100L84 90H-84Z" fill="#c46a5a" ${O(7)}/><rect x="-24" y="-10" width="48" height="26" rx="5" fill="#e6c97a" ${O(4)}/>${[0,1,2].map(i=>{const s=.5+.5*Math.abs(Math.sin(t*3+i*2));return g(-80+i*80,-110+(i%2)*20,s,`<path d="M0-18L5-5 18 0 5 5 0 18-5 5-18 0-5-5Z" fill="#fff6c0" ${O(3.5)}/>`)}).join('')}`,
+ book:t=>`<g transform="translate(-10 -14) scale(.72)"><g transform="rotate(-6)"><rect x="-90" y="-110" width="170" height="220" rx="8" fill="#5e4637" ${O(7)}/><rect x="-80" y="-100" width="12" height="200" fill="#3f2e24"/><text x="10" y="-30" text-anchor="middle" font-family="Alfa Slab One" font-size="26" fill="#e6c97a">DIÁRIO</text><path d="M-40 10H60M-40 34H60" stroke="#e6c97a" stroke-width="4"/></g><g transform="translate(60 10) rotate(${-14+Math.sin(t*2)*3})"><rect x="-74" y="-26" width="148" height="52" rx="8" fill="none" stroke="${RED}" stroke-width="7"/><text y="12" text-anchor="middle" font-family="Alfa Slab One" font-size="32" fill="${RED}">FALSO</text></g></g>`,
+ map:t=>`<path d="M-120-80L-40-100L40-80L120-100V80L40 100L-40 80L-120 100Z" fill="#e8d8b0" ${O(6)}/><path d="M-40-100V80M40-80V100" stroke="${INK}" stroke-width="3" stroke-dasharray="8 6"/><path d="M-90 20C-70-30-20 0 10-30C40-60 80-20 90 10" fill="none" stroke="#7a9a6a" stroke-width="6"/><g transform="translate(20 10) scale(${1+.15*Math.sin(t*4)})"><path d="M-16-16L16 16M16-16L-16 16" stroke="${RED}" stroke-width="9" stroke-linecap="round"/></g><text x="0" y="-40" text-anchor="middle" font-family="Alfa Slab One" font-size="26" fill="${INK}">POYAIS?</text>`,
+ bridge:t=>`<path d="M-140 60H140" ${O(9)}/>${[-70,70].map(x=>`<path d="M${x-18} 60V-80H${x+18}V60" fill="#a88a66" ${O(6)}/><path d="M${x-10}-50h20v40h-20Z" fill="${INK}"/>`).join('')}<path d="M-140 20Q-70-80 0 10Q70-80 140 20" fill="none" ${O(5)}/>${[-110,-40,40,110].map(x=>`<path d="M${x} ${Math.abs(x)>90?10:-10}V60" stroke="${INK}" stroke-width="3"/>`).join('')}<g transform="translate(0 ${-34+Math.sin(t*3)*4}) scale(.82)"><rect x="-56" y="-22" width="112" height="44" rx="6" fill="${CARD}" ${O(5)}/><text y="9" text-anchor="middle" font-family="Alfa Slab One" font-size="22" fill="${RED}">VENDE-SE</text></g>`,
+ pilot:t=>`<g transform="rotate(${Math.sin(t*2)*4})"><path d="M-110 10C-100-60 100-60 110 10Z" fill="#3f4a5a" ${O(7)}/><rect x="-120" y="6" width="240" height="26" rx="10" fill="#2f2219" ${O(6)}/><g transform="translate(0 -24)"><path d="M-46 0H46L30-10H-30Z" fill="#e6c97a" ${O(4)}/><circle r="12" fill="#e6c97a" ${O(4)}/></g></g><text y="96" text-anchor="middle" font-family="Alfa Slab One" font-size="48" fill="${INK}">?</text>`,
+ coupon:t=>`<g transform="rotate(${-6+Math.sin(t*2)*3})"><rect x="-110" y="-70" width="220" height="140" fill="${CARD}" ${O(6)}/><rect x="-96" y="-56" width="192" height="112" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="6 5"/><text y="-10" text-anchor="middle" font-family="Alfa Slab One" font-size="22" fill="${INK}">CUPOM POSTAL</text><text y="30" text-anchor="middle" font-family="Alfa Slab One" font-size="40" fill="${RED}">+50%</text></g>`,
+ pyramid:t=>`${[0,1,2,3].map(r=>[...Array(r+1)].map((_,i)=>{const x=(i-r/2)*54,y=-110+r*50;const fall=Math.max(0,Math.sin(t*1.2)-.6)*r*30;return `<g transform="translate(${x} ${y+fall})"><circle cy="-8" r="12" fill="${SKIN}" ${O(4)}/><path d="M-16 24C-16 4 16 4 16 24Z" fill="${r==0?'#e6c97a':VEST}" ${O(4)}/></g>`}).join('')).join('')}`,
+ eiffel:t=>`<g transform="translate(0 ${Math.sin(t*2)*3})"><path d="M0-130L-20-50L-50 80H-26L0 10L26 80H50L20-50Z" fill="#8a7a6a" ${O(6)}/><path d="M-30-10H30M-20-50H20" ${O(6)}/><path d="M-34 50Q0 20 34 50" fill="none" ${O(5)}/></g><g transform="translate(90 -40) rotate(${12+Math.sin(t*3)*6})"><rect x="-50" y="-22" width="100" height="44" rx="6" fill="${CARD}" ${O(5)}/><text y="9" text-anchor="middle" font-family="Alfa Slab One" font-size="22" fill="${RED}">VENDO</text></g>`,
+ heart:t=>`<g transform="scale(${1+.08*Math.abs(Math.sin(t*4))})"><path d="M0 90C-120 10-110-80-50-80C-20-80 0-56 0-40C0-56 20-80 50-80C110-80 120 10 0 90Z" fill="#c46a5a" ${O(8)}/></g><path d="M-60-110L60 110" stroke="${INK}" stroke-width="6" opacity=".0"/>`,
+ phonex:t=>`<rect x="-60" y="-110" width="120" height="210" rx="20" fill="${VEST}" ${O(7)}/><rect x="-48" y="-90" width="96" height="160" rx="8" fill="${CARD}" ${O(4)}/><rect x="-40" y="-70" width="80" height="44" rx="10" fill="#e6c97a" ${O(3.5)}/><text y="-42" text-anchor="middle" font-family="Alfa Slab One" font-size="16" fill="${INK}">URGENTE!</text><g transform="translate(0 20) rotate(${Math.sin(t*14)*5})"><path d="M0-40L40 30H-40Z" fill="#e6c97a" ${O(5)}/><text y="24" text-anchor="middle" font-family="Alfa Slab One" font-size="40" fill="${INK}">!</text></g>`,
+});
+const CFG={
+ abertura:{intro:{l1:'OS GOLPISTAS',l2:'MAIS GENIAIS',badge:'DA HISTÓRIA',bw:340,bfs:48,fs:62,sub:'10 histórias reais (e os truques de hoje)'}},
+ porque:{num:'',title:'Por que caímos?',icon:'heart',items:[[0,'Atacam as emoções'],[1,'Ganância · medo · vaidade · pressa']]},
+ cardiff:{num:10,title:'O gigante de pedra',icon:'giant',items:[[0,'EUA, 1869'],[1,'Esculpido e enterrado'],[2,'George Hull lucrou'],[3,'Até a cópia lotou!']],laugh:3},
+ vips:{num:9,title:'O falso herdeiro',icon:'mask',items:[[0,'Recife, carnaval de 2001'],[1,'Camarote e TV'],[2,'Virou filme']]},
+ delvey:{num:8,title:'A falsa herdeira',icon:'bag',items:[[0,'"Anna Delvey"'],[1,'Hotéis e festas de luxo'],[2,'Conta de US$ 60 mil'],[3,'Condenada em 2019']]},
+ diarios:{num:7,title:'Diários de Hitler',icon:'book',items:[[0,'Alemanha, 1983'],[1,'~9 milhões de marcos'],[2,'Falsificador: Kujau'],[3,'Vexame histórico']],take:2},
+ poyais:{num:6,title:'O país inventado',icon:'map',nothumb:1,items:[[0,'Poyais, anos 1820'],[1,'Terras e dinheiro falsos'],[2,'Colonos enganados']],worry:[2]},
+ parker:{num:5,title:'Vendedor de pontes',icon:'bridge',items:[[0,'George Parker'],[1,'Ponte do Brooklyn'],[2,'Perpétua em 1928'],[3,'Cabines de pedágio!']],laugh:3},
+ abagnale:{num:4,title:'Prenda-me se puder',icon:'pilot',items:[[0,'Piloto, médico, advogado?'],[1,'Virou filme'],[2,'Grande parte inventada']],take:2},
+ ponzi:{num:3,title:'Charles Ponzi',icon:'coupon',items:[[0,'Boston, 1920'],[1,'Pagava com dinheiro novo'],[2,'Cupons postais'],[3,'"Esquema Ponzi"']]},
+ madoff:{num:2,title:'Bernie Madoff',icon:'pyramid',nothumb:1,items:[[0,'Ex-presidente da Nasdaq'],[1,'Lucros "estáveis"'],[2,'US$ 65 bilhões no papel'],[3,'150 anos de prisão']],take:2},
+ lustig:{num:1,title:'Vendeu a Torre Eiffel',icon:'eiffel',items:[[0,'Paris, 1925'],[1,'Fingiu ser do governo'],[2,'Comprador envergonhado'],[3,'Tentou vender de novo!']],take:3},
+ truques:{num:'!',title:'Os truques de hoje',icon:'phonex',red:1,items:[[1,'Falsa autoridade'],[2,'Urgência e segredo'],[3,'Bom demais = golpe']]},
+ fim:{outro:{l1:'Qual golpe te',l2:'deixou chocado?'}},
+};
+
+const HOST=lia;
+function card(c,lt,k,t){
+  const ap=BK(P(lt,.05,.6));
+  const X=700,Y=70,Wd=520,Ht=500;
+  let s=`<g transform="translate(${X+Wd/2} ${Y+Ht/2}) scale(${ap}) rotate(${(1-ap)*-6}) translate(${-(X+Wd/2)} ${-(Y+Ht/2)})">
+  <rect x="${X+10}" y="${Y+12}" width="${Wd}" height="${Ht}" rx="18" fill="#3a2a1a" opacity=".25"/>
+  <rect x="${X}" y="${Y}" width="${Wd}" height="${Ht}" rx="18" fill="${CARD}" ${O(7)}/>
+  <rect x="${X+12}" y="${Y+12}" width="${Wd-24}" height="${Ht-24}" rx="12" fill="none" stroke="${INK}" stroke-width="2.5"/>
+  <path d="M${X} ${Y+94}H${X+Wd}" ${O(5)}/><rect x="${X+3}" y="${Y+3}" width="${Wd-6}" height="91" rx="15" fill="${c.red?RED:INK}"/>
+  ${c.num!==''&&c.num!==undefined?`<circle cx="${X+56}" cy="${Y+48}" r="34" fill="${CARD}" ${O(5)}/><text x="${X+56}" y="${Y+62}" text-anchor="middle" font-family="Alfa Slab One" font-size="${String(c.num).length>1?30:38}" fill="${INK}">${c.num}</text>`:''}
+  <text x="${c.num!==''&&c.num!==undefined?X+104:X+Wd/2}" y="${Y+64}" ${c.num!==''&&c.num!==undefined?'':'text-anchor="middle"'} font-family="Alfa Slab One" font-size="${c.title.length>15?32:40}" fill="${CARD}">${esc(c.title)}</text>
+  ${g(X+Wd/2,c.stamp?Y+180:Y+205,c.stamp?.8:1.05,IC[c.icon](t))}`;
+  const rows=c.stats?c.stats.map((r,i)=>r.length===3?[r[0],[r[1],r[2]]]:[i+1,r]):(c.items||[]).map(([li,tx])=>[li,tx]);
+  const y0=c.stamp?Y+292:Y+340, step=rows.length>3?(c.stamp?38:40):(c.stamp?46:52);
+  rows.forEach(([li,r],i)=>{const st=k[li]??1e9;const p=BK(P(lt,st,st+.45));if(p<=0)return;const y=y0+i*step;
+    s+=`<g transform="translate(${X+40+(1-p)*40} ${y}) " opacity="${Math.min(1,p)}">`+
+    (c.stats?`<text x="0" y="0" font-family="Lora" font-weight="700" font-size="28" fill="${INK}">${esc(r[0])}</text><text x="${Wd-80}" y="0" text-anchor="end" font-family="Alfa Slab One" font-size="30" fill="${RED}">${esc(r[1])}</text>`:
+    `<circle cx="6" cy="-10" r="10" fill="${c.red?RED:VEST}"/><text x="28" y="0" font-family="Lora" font-weight="700" font-size="${r.length>30?24:r.length>24?27:30}" fill="${INK}">${esc(r)}</text>`)+`</g>`});
+  if(c.stamp){const st=k[c.stamp[0]]??1e9;const p=P(lt,st,st+.35);if(p>0){const sc=L(2.2,1,E(p));s+=`<g transform="translate(${X+Wd/2} ${Y+Ht-40}) rotate(-5) scale(${sc})" opacity="${p}"><rect x="-235" y="-30" width="470" height="56" rx="8" fill="${CARD}" stroke="${RED}" stroke-width="6"/><text y="12" text-anchor="middle" font-family="Alfa Slab One" font-size="${c.stamp[1].length>22?24:28}" fill="${RED}">${esc(c.stamp[1])}</text></g>`}}
+  return s+'</g>';
+}
+function introCard(lt,k,t){
+  const I=CFG.abertura.intro;
+  const p=BK(P(lt,.1,.8)),p2=BK(P(lt,(k[1]??3),(k[1]??3)+.6)),p3=BK(P(lt,(k[2]??6),(k[2]??6)+.6));
+  const fx=(I.fx||IC.billsfx)(lt);
+  return `${fx}<g transform="translate(1000 230) scale(${p}) rotate(-4)"><text text-anchor="middle" font-family="Alfa Slab One" font-size="${I.fs||92}" fill="${CARD}" stroke="${INK}" stroke-width="16" paint-order="stroke">${esc(I.l1)}</text><text y="${(I.fs||92)+4}" text-anchor="middle" font-family="Alfa Slab One" font-size="${I.fs||92}" fill="${CARD}" stroke="${INK}" stroke-width="16" paint-order="stroke">${esc(I.l2)}</text></g>
+  <g transform="translate(1000 450) scale(${p2}) rotate(3)"><rect x="${-I.bw/2}" y="-52" width="${I.bw}" height="96" rx="16" fill="${RED}" ${O(7)}/><text y="${I.bfs?20:28}" text-anchor="middle" font-family="Alfa Slab One" font-size="${I.bfs||70}" fill="${CARD}">${esc(I.badge)}</text></g>
+  <g transform="translate(1000 560) scale(${p3})"><text text-anchor="middle" font-family="Lora" font-weight="700" font-size="27" fill="${INK}">${esc(I.sub)}</text></g>`;
+}
+function outroCard(lt,k,t){
+  const Q=CFG.fim.outro;
+  const p=BK(P(lt,.1,.7)),p2=BK(P(lt,(k[1]??3),(k[1]??3)+.6));
+  return `<g transform="translate(960 190) scale(${p})"><text text-anchor="middle" font-family="Alfa Slab One" font-size="54" fill="${CARD}" stroke="${INK}" stroke-width="12" paint-order="stroke">${esc(Q.l1)}</text><text y="66" text-anchor="middle" font-family="Alfa Slab One" font-size="54" fill="${CARD}" stroke="${INK}" stroke-width="12" paint-order="stroke">${esc(Q.l2)}</text></g>
+  ${g(800,430,.75*p2,IC.bell(t))}<g transform="translate(1010 440) scale(${p2}) rotate(-3)"><rect x="-150" y="-44" width="300" height="88" rx="14" fill="${RED}" ${O(7)}/><text y="16" text-anchor="middle" font-family="Alfa Slab One" font-size="40" fill="${CARD}">INSCREVA-SE</text></g>`;
+}
+/* ---------- env (lip sync) ---------- */
+function env(T){const i=Math.floor(T*24);if(i<0||i>=ENV.length)return 0;return (ENV.charCodeAt(i)-48)/9}
+/* ---------- scene timeline ---------- */
+const starts=[];let tot=0;SC.forEach(s=>{starts.push(tot);tot+=s.d});
+function frame(T){
+  let si=0;while(si<SC.length-1&&T>=starts[si+1])si++;
+  const sc=SC[si],lt=T-starts[si],key=sc.key,c=CFG[key],k=sc.cap.map(x=>x[0]),ends=sc.cap.map(x=>x[2]??x[0]+3);
+  const seed=Math.floor(T*12)%6+1;
+  // talking
+  let li=-1;k.forEach((st,i)=>{if(lt>=st-.05)li=i});
+  const speaking=li>=0&&lt<=ends[li]+.05;
+  const e=env(T);
+  const m=speaking?Math.min(1,.12+e*1.15):.5;
+  // gestures: build events
+  const ev=[];
+  if(c.intro){ev.push(['wave',0.2,2.8]);ev.push(['point',k[1]??3,(k[1]??3)+1.6]);ev.push(['thumb',k[2]??6,(k[2]??6)+1.8])}
+  else if(c.outro){ev.push(['point',k[0]+.2,k[0]+1.8]);ev.push(['wave',k[1]??3,sc.d])}
+  else{
+    ev.push(['point',k[0]+.1,k[0]+1.5]);
+    k.forEach((st,i)=>{if(i>0&&i<k.length-1&&i%2==1)ev.push(['point',st+.05,st+1.2])});
+    if(!c.red&&!c.nothumb&&k.length>1)ev.push(['thumb',k[k.length-1]+.1,k[k.length-1]+1.6]);
+    if(c.stamp)ev.push(['point',k[c.stamp[0]]+.05,k[c.stamp[0]]+1.4]);
+  }
+  const base=speaking?POSE.present:POSE.rest; const bw=speaking?1:E(P(lt-ends[Math.max(0,li)],0,.6));
+  let th1=L(POSE.present.a,POSE.rest.a,speaking?0:bw), th2=L(POSE.present.b,POSE.rest.b,speaking?0:bw);
+  if(c.intro||c.outro){th1=POSE.present.a;th2=POSE.present.b}
+  let best=['present',0],waveA=0;
+  ev.forEach(([n,a,b])=>{const w=E(P(lt,a,a+.35))*(1-E(P(lt,b-.35,b)));if(w<=0)return;const q=POSE[n];th1=L(th1,q.a,w);th2=L(th2,q.b,w);if(w>best[1])best=[n,w];if(n==='wave')waveA=Math.max(waveA,w)});
+  const gest=speaking&&best[1]<.3?Math.sin(T*3.1)*6:0;
+  const wv=Math.sin(T*9.5)*24*waveA;
+  const hand=best[1]>.5?POSE[best[0]].h:'open';
+  const hr=best[1]>.5?POSE[best[0]].r:.7;
+  // expressions
+  let closeL=0;const bl=(T%3.7);if(bl<.18)closeL=1-Math.abs(bl/.09-1);
+  let closeR=closeL;
+  let winkR=0;if(c.outro){const w0=(k[1]??3)+2.2;if(lt>w0&&lt<w0+.45){closeR=1-Math.abs((lt-w0)/.225-1);winkR=1}}
+  const worry=c.worry?Math.max(0,...c.worry.map(i=>k[i]!==undefined?E(P(lt,k[i],k[i]+.3))*(1-E(P(lt,(k[i+1]??sc.d)-.2,(k[i+1]??sc.d)))):0)):0;
+  const tk=c.take===undefined?null:(c.take===1?.1:k[c.take]+.1);const take=tk!==null?E(P(lt,tk,tk+.2))*(1-E(P(lt,tk+1,tk+1.3))):0;
+  const laugh=c.laugh!==undefined&&lt>(ends[c.laugh]??99)&&lt<(ends[c.laugh]??99)+.9;
+  const A={th1:th1+gest,th2:th2+wv*.5+gest,hand,hr,hrot:wv*.6,m:take>.3?.9:(laugh?.5+.4*Math.abs(Math.sin(T*14)):m),talk:speaking,waveA,closeL:laugh?1:closeL,closeR:laugh?1:closeR,winkR,take,worry:worry*(1-take),laugh,px:best[0]==='point'&&best[1]>.5?10:(speaking?Math.sin(T*.9)*4:5),brow:speaking?e*8:0+take*20};
+  // scene transitions (wipe flash on scene change)
+  const tr=lt<.25?1-lt/.25:0;
+  const iris=Math.max(.1,900*E(P(T,0,.6))*(1-E(P(T,tot-.9,tot-.1))));
+  const cap=li>=0?sc.cap[li][1]:'';
+  const capL=wrap(cap,64);
+  const content=c.intro?introCard(lt,k,T):c.outro?outroCard(lt,k,T):card(c,lt,k,T);
+  return `<svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <filter id="boil" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="${seed}"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="${seed*7}"/><feColorMatrix values="0 0 0 0 .22  0 0 0 0 .17  0 0 0 0 .11  0 0 0 .45 0"/></filter>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .22  0 0 0 .14 0"/></filter>
+ <radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".62" stop-color="#3a2a1a" stop-opacity="0"/><stop offset="1" stop-color="#2a1d10" stop-opacity=".42"/></radialGradient>
+ <radialGradient id="spot" cx=".28" cy=".55" r=".45"><stop offset="0" stop-color="#fff8e6" stop-opacity=".55"/><stop offset="1" stop-color="#fff8e6" stop-opacity="0"/></radialGradient>
+ <mask id="iris"><rect width="1280" height="720" fill="#000"/><circle cx="640" cy="330" r="${iris}" fill="#fff"/></mask>
+</defs>
+<rect width="1280" height="720" fill="#120d08"/>
+<g mask="url(#iris)">
+<rect width="1280" height="720" fill="${PAP}"/><rect width="1280" height="720" filter="url(#paper)"/><rect width="1280" height="720" fill="url(#spot)"/>
+<rect x="18" y="18" width="1244" height="684" rx="14" fill="none" stroke="${INK}" stroke-width="3" opacity=".55"/><rect x="28" y="28" width="1224" height="664" rx="10" fill="none" stroke="${INK}" stroke-width="1.5" opacity=".4"/>
+<g filter="url(#boil)">
+ ${content}
+ <g transform="translate(-300 22) translate(615 740) scale(.84) translate(-615 -740)">${HOST(T,A)}</g>
+</g>
+${capL.length&&!c.intro&&!c.outro?`<g><rect x="${640-Math.max(...capL.map(x=>x.length))*7.6-24}" y="${674-capL.length*30}" width="${Math.max(...capL.map(x=>x.length))*15.2+48}" height="${capL.length*30+20}" rx="10" fill="#211912" opacity=".82"/>${capL.map((l,i)=>`<text x="640" y="${700-capL.length*30+i*30}" text-anchor="middle" font-family="Lora" font-weight="700" font-size="24" fill="#f4ecdb">${esc(l)}</text>`).join('')}</g>`:''}
+<rect width="1280" height="720" filter="url(#grain)" opacity=".45"/>
+<rect width="1280" height="720" fill="url(#vg)"/>
+${seed%3===0?`<path d="M${180+seed*160} 0V720" stroke="#3a2a1a" stroke-width="1.5" opacity=".28"/>`:''}
+<rect width="1280" height="720" fill="#fff8e8" opacity="${.03+.025*Math.sin(T*37)+tr*.5}"/>
+</g></svg>`;
+}
+/* ---------- player ---------- */
+const st=document.getElementById('stage'),au=document.getElementById('au'),go=document.getElementById('go'),pp=document.getElementById('pp'),sk=document.getElementById('sk'),tm=document.getElementById('tm');
+const view=document.createElement('div');st.prepend(view);
+let manual=false;
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function draw(T){view.innerHTML=frame(Math.min(T,tot-.01));sk.value=Math.round(T/tot*1000);tm.textContent=fmt(T)+' / '+fmt(tot)}
+window.seekTo=T=>{manual=true;go.hidden=true;view.innerHTML=frame(Math.min(T,tot-.01))};
+function loop(){if(manual)return;draw(au.currentTime||0);requestAnimationFrame(loop)}
+go.onclick=()=>{go.hidden=true;au.play();pp.textContent='Pausar'};
+pp.onclick=()=>{if(au.paused){au.play();go.hidden=true;pp.textContent='Pausar'}else{au.pause();pp.textContent='Continuar'}};
+sk.oninput=()=>{au.currentTime=sk.value/1000*tot;draw(au.currentTime)};
+au.onended=()=>{go.hidden=false;go.firstChild.textContent='↻ Assistir de novo';pp.textContent='Continuar'};
+draw(0);loop();
+}
+</script></body></html>
