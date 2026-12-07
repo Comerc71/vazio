@@ -1,6 +1,6 @@
 # Oração das 5h da manhã: segunda-feira abençoada
 
-Capa: `capa-oracao-5h-segunda.png` (1280×720)
+Capa: `capa-oracao-5h-segunda.png` (1280×720) · Duração: 10:56 (permite anúncios no meio do vídeo)
 
 ## Título (escolha um)
 
