@@ -13,7 +13,7 @@ Canal: Mundo Variado · Capa: `capa-seis-graus.png` (1280×720)
 
 Você sabia que, provavelmente, está a poucos apertos de mão de qualquer pessoa do planeta? Do seu vizinho a um astronauta. 🌍🤝
 
-Neste vídeo, a Lia conta a história real da teoria dos seis graus de separação. Ela começa com a aposta de um escritor húngaro em 1929 e passa pelo experimento das cartas de Stanley Milgram, pelo jogo do Kevin Bacon e pelo número de Erdős dos cientistas. Ela também mostra como Albert Einstein se liga ao Whindersson Nunes em só 6 apertos de mão: Einstein → Mário Schenberg → Oscar Niemeyer → Leonel Brizola → Jô Soares → Fábio Porchat → Whindersson. Depois explica a matemática por trás disso, o que é uma "rede de mundo pequeno" e por que os seus conhecidos podem valer mais do que os seus melhores amigos na hora de arrumar um emprego.
+Neste vídeo animado, você vai conhecer a história real da teoria dos seis graus de separação. Começa com a aposta de um escritor húngaro em 1929 e passa pelo experimento das cartas de Stanley Milgram, pelo jogo do Kevin Bacon e pelo número de Erdős dos cientistas. E mostra como Albert Einstein se liga ao Whindersson Nunes em só 6 apertos de mão: Einstein → Mário Schenberg → Oscar Niemeyer → Leonel Brizola → Jô Soares → Fábio Porchat → Whindersson. Depois explica a matemática por trás disso, o que é uma "rede de mundo pequeno" e por que os seus conhecidos podem valer mais do que os seus melhores amigos na hora de arrumar um emprego.
 
 E no final: o que os estudos com milhões de usuários de internet descobriram, os limites da teoria e como usar isso a seu favor. 💡
 
