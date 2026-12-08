@@ -1,6 +1,6 @@
 # Oração das 18h: entregue o peso do dia a Deus
 
-Canal: Altar de Bolso · Capa: `capa-oracao-18h-terca.png` (1280×720) · Duração: mais de 8 minutos (permite anúncios no meio do vídeo)
+Canal: Altar de Bolso · Capa: `capa-oracao-18h-terca.png` (1280×720) · Duração: 9:34 (permite anúncios no meio do vídeo)
 
 ## Título (escolha um)
 
